@@ -6,13 +6,13 @@ export default function Projects() {
       title: 'Civic Issues Reporting Portal',
       description: 'Community portal for reporting and tracking civic issues with MySQL and MongoDB backend.',
       tech: ['MySQL', 'MongoDB', 'Django'],
-      links: { live: '#', github: '#' }
+      links: { live: '#', github: 'https://github.com/yummyash/civic-issue-reporting-portal' }
     },
     {
       title: 'Canfezz App - Anonymous Chatting',
       description: 'Real-time chat app with secure authentication and end-to-end encryption.',
       tech: ['WebSocket', 'Encryption', 'Node.js'],
-      links: { live: '#', github: '#' }
+      links: { live: '#', github: 'https://github.com/yummyash/canfezz-chat-app' }
     },
     {
       title: 'News App - Real-Time Updates',
